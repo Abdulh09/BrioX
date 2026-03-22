@@ -1,0 +1,3544 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BrioX.com</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="top-header-wrapper position-relative">
+      <div class="container d-flex justify-content-between">
+        <div class="logo">
+          <a class="navbar-brand" href="#"
+            ><img src="Assets/logo.png" alt=""
+          /></a>
+        </div>
+        <div class="top-middle d-flex align-items-center">
+          <div class="top-social-icon d-flex">
+            <span
+              ><a href="#"><i class="fa-brands fa-facebook-f"></i></a
+            ></span>
+            <span
+              ><a href="#"><i class="fa-brands fa-x-twitter"></i></a
+            ></span>
+            <span
+              ><a href="#"><i class="fa-brands fa-instagram"></i></a
+            ></span>
+          </div>
+          <form class="d-none d-md-flex align-items-center" role="search">
+            <input
+              class="form-control me-2"
+              type="text"
+              placeholder="Enter your key words"
+              aria-label="Search"
+            />
+            <span class="search-icon">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </span>
+          </form>
+        </div>
+        <div class="top-button d-flex">
+          <button
+            type="button"
+            class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+          >
+            <span class="btn-icon">
+              <i class="fa-solid fa-chevron-right"></i> </span
+            >Get In Touch
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="header-wrapper">
+      <div
+        class="container d-flex justify-content-between align-items-center position-relative"
+      >
+        <div class="left-header">
+          <nav class="navbar navbar-expand-lg navbar-dark position-static">
+            <div class="container-fluid p-0">
+              <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNavbar"
+                aria-controls="offcanvasNavbar"
+                aria-label="Toggle navigation"
+              >
+                <span class="nav-toggler-icon"
+                  ><i class="fa-solid fa-bars"></i
+                ></span>
+              </button>
+              <div
+                class="offcanvas offcanvas-end"
+                tabindex="-1"
+                id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel"
+              >
+                <div class="offcanvas-header">
+                  <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="offcanvas"
+                    aria-label="Close"
+                  ></button>
+                </div>
+                <div class="offcanvas-body">
+                  <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">Services</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">Pages</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="#">Contact Us</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+        <div class="right-header d-none d-lg-flex">
+          <div class="dropdown">
+            <button
+              class="btn dropdown-toggle"
+              type="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              En
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Hindi</a></li>
+              <li><a class="dropdown-item" href="#">En UK</a></li>
+              <li><a class="dropdown-item" href="#">Un</a></li>
+            </ul>
+          </div>
+          <div class="button border-black">
+            <button type="button" class="btn btn-light" aria-expanded="false">
+              <img src="Assets/grid.png" alt="" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-wrapper">
+      <div class="container position-relative">
+        <!-- Slider main container -->
+        <div class="swiper" id="hero-slider">
+          <!-- Additional required wrapper -->
+          <div class="swiper-wrapper">
+            <!-- Slides -->
+            <div class="swiper-slide">
+              <div
+                class="container position-relative z-2 text-white col-xxl-8 px-4 py-5"
+              >
+                <div
+                  class="row flex-column-reverse flex-lg-row align-items-center g-5 py-5"
+                >
+                  <div class="col-lg-6">
+                    <div
+                      class="hero-top rounded-pill d-flex align-items-center gap-2"
+                    >
+                      <i
+                        class="fa-solid fa-circle"
+                        style="font-size: 5px; color: #ffe375"
+                      ></i>
+                      <p class="mb-0 fw-semibold">Best Construction</p>
+                    </div>
+                    <h1 class="fw-bold mb-0">Ready for your building.</h1>
+                    <p class="hero-text mb-0">
+                      Quickly design and customize responsive mobile-first sites
+                      with Bootstrap, the world’s most popular front-end open
+                      source toolkit,
+                    </p>
+                    <div class="position-relative d-flex">
+                      <button
+                        type="button"
+                        class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+                      >
+                        <span class="btn-icon">
+                          <i
+                            class="fa-solid fa-chevron-right text-white"
+                          ></i> </span
+                        >Read More
+                      </button>
+                    </div>
+                  </div>
+                  <div class="col-10 col-sm-8 col-lg-6">
+                    <img
+                      src="Assets/hero-2.png"
+                      class="d-block mx-lg-auto img-fluid"
+                      alt="Bootstrap Themes"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+                <div class="y-box"></div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="container position-relative z-2 text-white col-xxl-8 px-4 py-5"
+              >
+                <div
+                  class="row flex-column-reverse flex-lg-row align-items-center g-5 py-5"
+                >
+                  <div class="col-lg-6">
+                    <div
+                      class="hero-top rounded-pill d-flex align-items-center gap-2"
+                    >
+                      <i
+                        class="fa-solid fa-circle"
+                        style="font-size: 5px; color: #ffe375"
+                      ></i>
+                      <p class="mb-0 fw-semibold">Best Construction</p>
+                    </div>
+                    <h1 class="fw-bold mb-0">Ready for your building.</h1>
+                    <p class="hero-text mb-0">
+                      Quickly design and customize responsive mobile-first sites
+                      with Bootstrap, the world’s most popular front-end open
+                      source toolkit,
+                    </p>
+                    <div class="position-relative d-flex">
+                      <button
+                        type="button"
+                        class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+                      >
+                        <span class="btn-icon">
+                          <i
+                            class="fa-solid fa-chevron-right text-white"
+                          ></i> </span
+                        >Read More
+                      </button>
+                    </div>
+                  </div>
+                  <div class="col-10 col-sm-8 col-lg-6">
+                    <img
+                      src="Assets/hero-2.png"
+                      class="d-block mx-lg-auto img-fluid"
+                      alt="Bootstrap Themes"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+                <div class="y-box"></div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="container position-relative z-2 text-white col-xxl-8 px-4 py-5"
+              >
+                <div
+                  class="row flex-column-reverse flex-lg-row align-items-center g-5 py-5"
+                >
+                  <div class="col-lg-6">
+                    <div
+                      class="hero-top rounded-pill d-flex align-items-center gap-2"
+                    >
+                      <i
+                        class="fa-solid fa-circle"
+                        style="font-size: 5px; color: #ffe375"
+                      ></i>
+                      <p class="mb-0 fw-semibold">Best Construction</p>
+                    </div>
+                    <h1 class="fw-bold mb-0">Ready for your building.</h1>
+                    <p class="hero-text mb-0">
+                      Quickly design and customize responsive mobile-first sites
+                      with Bootstrap, the world’s most popular front-end open
+                      source toolkit,
+                    </p>
+                    <div class="position-relative d-flex">
+                      <button
+                        type="button"
+                        class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+                      >
+                        <span class="btn-icon">
+                          <i
+                            class="fa-solid fa-chevron-right text-white"
+                          ></i> </span
+                        >Read More
+                      </button>
+                    </div>
+                  </div>
+                  <div class="col-10 col-sm-8 col-lg-6">
+                    <img
+                      src="Assets/hero-2.png"
+                      class="d-block mx-lg-auto img-fluid"
+                      alt="Bootstrap Themes"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+                <div class="y-box"></div>
+              </div>
+            </div>
+          </div>
+          <!-- If we need pagination -->
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </div>
+    <div class="marquee-wrapper">
+      <div class="marquee-content d-flex">
+        <div class="marquee-item fw-bold d-flex align-items-center gap-2 px-4">
+          <i class="fa-solid fa-star-of-life"></i>
+          <span class="marquee-txt-stroke">MAINTENANCE</span>
+        </div>
+        <div class="marquee-item d-flex align-items-center gap-2 px-4 fw-bold">
+          <i class="fa-solid fa-star-of-life"></i> INTERIOR
+        </div>
+        <div class="marquee-item fw-bold d-flex align-items-center gap-2 px-4">
+          <i class="fa-solid fa-star-of-life"></i>
+          <span class="marquee-txt-stroke">RENOVATION</span>
+        </div>
+        <div class="marquee-item d-flex align-items-center gap-2 px-4 fw-bold">
+          <i class="fa-solid fa-star-of-life"></i> RESIDENTAL
+        </div>
+      </div>
+    </div>
+    <div class="about-wrapper">
+      <div class="container text-white col-xxl-8 px-lg-4 py-5">
+        <div
+          class="row flex-column flex-lg-row row-gap-4 align-items-center py-5"
+        >
+          <div class="col-lg-6 position-relative">
+            <img
+              src="Assets/About Image.webp"
+              class="d-block mx-lg-auto img-fluid"
+              alt="Bootstrap Themes"
+              loading="lazy"
+            />
+            <div
+              class="box-container container d-flex flex-lg-column position-absolute"
+            >
+              <div class="stat-card">
+                <div class="y-strip d-none d-lg-block"></div>
+                <div class="stat-item">
+                  <h3>785+</h3>
+                  <p>Commercial Projects</p>
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="y-strip s2 d-none d-lg-block"></div>
+                <div class="stat-item">
+                  <h3>48+</h3>
+                  <p>Running Projects</p>
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="y-strip s3 d-none d-lg-block"></div>
+                <div class="stat-item">
+                  <h3>20m</h3>
+                  <p>Commercial Projects</p>
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="y-strip s4 d-none d-lg-block"></div>
+                <div class="stat-item">
+                  <h3>36+</h3>
+                  <p>Years Experience</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="highlight d-flex align-items-center gap-2 px-2">
+              <i
+                class="fa-solid fa-circle"
+                style="font-size: 5px; color: #131313"
+              ></i>
+              <p class="mb-0 fw-semibold">Our About Us</p>
+            </div>
+            <h2 class="about-title fw-bold mb-0">
+              Quality design Through Expert engineers.
+            </h2>
+            <p class="about-text mb-0">
+              Quickly design and customize responsive mobile-first sites with
+              Bootstrap, the world’s most popular front-end open source toolkit,
+              Bootstrap, the world’s most popular front-end open source toolkit,
+              open source toolkit,
+            </p>
+            <div class="bottom">
+              <div class="text-black d-flex gap-2">
+                <div class="b-icon">
+                  <span
+                    class="rounded-circle d-flex align-items-center justify-content-center"
+                    ><i class="fa-solid fa-minus"></i
+                  ></span>
+                </div>
+                <div class="bottom-title">
+                  <h3 class="mb-0 fw-semibold fs-6">
+                    Fastering a collaborative environment with our clients.
+                  </h3>
+                  <p class="mb-0">
+                    Quod maxime place at facere possimus omnis lup dolor ibus
+                    Lorem, ipsum.
+                  </p>
+                </div>
+              </div>
+              <div class="text-black d-flex gap-2">
+                <span
+                  class="rounded-circle d-flex align-items-center justify-content-center"
+                  ><i class="fa-solid fa-plus"></i
+                ></span>
+                <h3 class="mb-0 fw-semibold fs-6">
+                  Creating sustainable and lasting structures.
+                </h3>
+              </div>
+            </div>
+            <div class="position-relative d-flex">
+              <button
+                type="button"
+                class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+              >
+                <span class="btn-icon">
+                  <i class="fa-solid fa-chevron-right text-white"></i> </span
+                >Read More
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="container pt-5">
+          <div class="row row-gap-3">
+            <div class="col-lg-6">
+              <div class="card">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Our Mission: -</h5>
+                  <h6 class="card-subtitle">
+                    We do building construction with expertise.
+                  </h6>
+                  <p class="card-text pt-3">
+                    Quod maxime placeat facere possimus, omnis luptas ssumenda
+                    est, nis asperiores repellat.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="card">
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">Our Vision: -</h5>
+                  <h6 class="card-subtitle">
+                    We move forward with the highest dreams.
+                  </h6>
+                  <p class="card-text pt-3">
+                    Quod maxime placeat facere possimus, omnis luptas ssumenda
+                    est, nis asperiores repellat.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="service-wrapper">
+      <div class="container">
+        <div class="s-top d-flex justify-content-between align-items-center">
+          <div class="s-top-left">
+            <div class="highlight d-flex align-items-center gap-2 px-2">
+              <i
+                class="fa-solid fa-circle"
+                style="font-size: 5px; color: #131313"
+              ></i>
+              <p class="mb-0 fw-semibold">What We Offer</p>
+            </div>
+            <h2 class="service-title fw-bold mb-0">Building Our Services.</h2>
+          </div>
+          <div class="s-top-right d-flex gap-2">
+            <a class="btn btn-primary" href="#" role="button"
+              ><i class="fa-solid fa-arrow-left"></i
+            ></a>
+            <a class="btn btn-primary" href="#" role="button"
+              ><i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+        <div class="d-flex justify-content-between flex-wrap">
+          <div
+            class="d-flex"
+          >
+            <div class="card active">
+              <div class="outer-box text-center">
+                <button
+                  type="button"
+                  class="btn border-0 rounded-0 fw-semibold showBtn"
+                >
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <div
+                  class="vertical-text text-start d-flex align-items-center fw-bold"
+                >
+                  <span>
+                    <img
+                      src="Assets/cube_443268.png"
+                      class="img-fluid"
+                      width="50"
+                      alt=""
+                    />
+                  </span>
+                  3D Modeling & <br />
+                  Visualization
+                </div>
+              </div>
+              <div class="card-content position-relative">
+                <div class="float-button position-absolute">
+                  <a
+                    class="btn btn-primary hideBtn"
+                    href="javascript:void(0)"
+                    role="button"
+                    ><i class="fa-solid fa-arrow-left"></i
+                  ></a>
+                </div>
+                <img src="Assets/about-img.jpg" class="img-fluid" alt="..." />
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">
+                    Initial computer <br />
+                    Designs
+                  </h5>
+                  <p class="card-text mb-0">
+                    When an unknown printer took a galley of type and scrambled
+                    it to make a type specime. It has survived not only five
+                    centuries, but also the leap ques into electronic
+                    typesetting.
+                  </p>
+                  <a href="#" class="card-link fw-semibold">See More Details</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="d-flex"
+          >
+            <div class="card">
+              <div class="outer-box text-center">
+                <button
+                  type="button"
+                  class="btn border-0 rounded-0 fw-semibold showBtn"
+                >
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <div
+                  class="vertical-text text-start d-flex align-items-center fw-bold"
+                >
+                  <span>
+                    <img
+                      src="Assets/cube_443268.png"
+                      class="img-fluid"
+                      width="50"
+                      alt=""
+                    />
+                  </span>
+                  3D Modeling & <br />
+                  Visualization
+                </div>
+              </div>
+              <div class="card-content position-relative">
+                <div class="float-button position-absolute">
+                  <a
+                    class="btn btn-primary hideBtn"
+                    href="javascript:void(0)"
+                    role="button"
+                    ><i class="fa-solid fa-arrow-left"></i
+                  ></a>
+                </div>
+                <img src="Assets/about-img.jpg" class="img-fluid" alt="..." />
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">
+                    Initial computer <br />
+                    Designs
+                  </h5>
+                  <p class="card-text mb-0">
+                    When an unknown printer took a galley of type and scrambled
+                    it to make a type specime. It has survived not only five
+                    centuries, but also the leap ques into electronic
+                    typesetting.
+                  </p>
+                  <a href="#" class="card-link fw-semibold">See More Details</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="d-flex"
+          >
+            <div class="card">
+              <div class="outer-box text-center">
+                <button
+                  type="button"
+                  class="btn border-0 rounded-0 fw-semibold showBtn"
+                >
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <div
+                  class="vertical-text text-start d-flex align-items-center fw-bold"
+                >
+                  <span>
+                    <img
+                      src="Assets/cube_443268.png"
+                      class="img-fluid"
+                      width="50"
+                      alt=""
+                    />
+                  </span>
+                  3D Modeling & <br />
+                  Visualization
+                </div>
+              </div>
+              <div class="card-content position-relative">
+                <div class="float-button position-absolute">
+                  <a
+                    class="btn btn-primary hideBtn"
+                    href="javascript:void(0)"
+                    role="button"
+                    ><i class="fa-solid fa-arrow-left"></i
+                  ></a>
+                </div>
+                <img src="Assets/about-img.jpg" class="img-fluid" alt="..." />
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">
+                    Initial computer <br />
+                    Designs
+                  </h5>
+                  <p class="card-text mb-0">
+                    When an unknown printer took a galley of type and scrambled
+                    it to make a type specime. It has survived not only five
+                    centuries, but also the leap ques into electronic
+                    typesetting.
+                  </p>
+                  <a href="#" class="card-link fw-semibold">See More Details</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="d-flex"
+          >
+            <div class="card">
+              <div class="outer-box text-center">
+                <button
+                  type="button"
+                  class="btn border-0 rounded-0 fw-semibold showBtn"
+                >
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <div
+                  class="vertical-text text-start d-flex align-items-center fw-bold"
+                >
+                  <span>
+                    <img
+                      src="Assets/cube_443268.png"
+                      class="img-fluid"
+                      width="50"
+                      alt=""
+                    />
+                  </span>
+                  3D Modeling & <br />
+                  Visualization
+                </div>
+              </div>
+              <div class="card-content position-relative">
+                <div class="float-button position-absolute">
+                  <a
+                    class="btn btn-primary hideBtn"
+                    href="javascript:void(0)"
+                    role="button"
+                    ><i class="fa-solid fa-arrow-left"></i
+                  ></a>
+                </div>
+                <img src="Assets/about-img.jpg" class="img-fluid" alt="..." />
+                <div class="card-body">
+                  <h5 class="card-title fw-bold">
+                    Initial computer <br />
+                    Designs
+                  </h5>
+                  <p class="card-text mb-0">
+                    When an unknown printer took a galley of type and scrambled
+                    it to make a type specime. It has survived not only five
+                    centuries, but also the leap ques into electronic
+                    typesetting.
+                  </p>
+                  <a href="#" class="card-link fw-semibold">See More Details</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="working-wrapper">
+      <div class="container">
+        <div class="w-top pb-5 d-flex flex-column align-items-center">
+          <div class="highlight d-flex align-items-center gap-2 px-2">
+            <i
+              class="fa-solid fa-circle"
+              style="font-size: 5px; color: #131313"
+            ></i>
+            <p class="mb-0 fw-semibold">How its Works</p>
+          </div>
+          <h2 class="service-title fw-bold mb-0">Company Working Process</h2>
+        </div>
+        <div class="row row-gap-3">
+          <div class="col-lg-3 col-md-6">
+            <div class="card">
+              <div class="card-body text-white">
+                <p class="card-no pb-4">01</p>
+                <h5 class="card-title fw-semibold pb-4 mb-0">
+                  Planning & Ideas
+                </h5>
+                <p class="card-text">
+                  With supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="card">
+              <div class="card-body text-white">
+                <p class="card-no pb-4">02</p>
+                <h5 class="card-title fw-semibold pb-4 mb-0">Review Submite</h5>
+                <p class="card-text">
+                  With supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-8">
+            <div class="card">
+              <div class="card-body text-white">
+                <p class="card-no pb-4">02</p>
+                <h5 class="card-title fw-semibold pb-4 mb-0">
+                  Feedback & Improve
+                </h5>
+                <p class="card-text">
+                  With supporting text below as a natural lead-in to additional
+                  content.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="text-center py-5 mb-0">
+          If you like our processing, please submit the file.
+          <a href="#" class="card-link">Submit Your Application</a>
+        </p>
+      </div>
+    </div>
+    <div class="client-wrapper">
+      <div class="container py-4">
+        <div
+          class="client-header d-flex flex-column flex-lg-row justify-content-between align-items-center gap-3"
+        >
+          <h3 class="mb-0 fs-6">Clients Who Have Worked With</h3>
+          <div class="h-divide"></div>
+        </div>
+        <div
+          class="client d-flex flex-wrap gap-3 align-items-center justify-content-between pt-5"
+        >
+          <div class="client-logo">
+            <img src="Assets/client1.png" class="img-fluid" alt="" />
+          </div>
+          <div class="client-logo">
+            <img src="Assets/client2.png" class="img-fluid" alt="" />
+          </div>
+          <div class="client-logo">
+            <img src="Assets/client3.png" class="img-fluid" alt="" />
+          </div>
+          <div class="client-logo">
+            <img src="Assets/client4.png" class="img-fluid" alt="" />
+          </div>
+          <div class="client-logo">
+            <img src="Assets/client5.png" class="img-fluid" alt="" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="offer-wrapper">
+      <div class="container-fluid position-relative">
+        <div class="offer-top pb-5 d-flex flex-column align-items-center">
+          <div class="highlight d-flex align-items-center gap-2 px-2">
+            <i
+              class="fa-solid fa-circle"
+              style="font-size: 5px; color: #131313"
+            ></i>
+            <p class="mb-0 fw-semibold">What We Offer</p>
+          </div>
+          <h2 class="offer-title text-center fw-bold mb-0">
+            Check What We offer for <br />
+            your home.
+          </h2>
+        </div>
+        <div class="offer-tab pt-3 justify-content-center">
+          <ul
+            class="nav nav-underline justify-content-center mb-5 column-gap-5"
+            id="pills-tab"
+            role="tablist"
+          >
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link active"
+                id="pills-home-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-home"
+                type="button"
+                role="tab"
+                aria-controls="pills-home"
+                aria-selected="true"
+              >
+                All Projects
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="pills-profile-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-profile"
+                type="button"
+                role="tab"
+                aria-controls="pills-profile"
+                aria-selected="false"
+              >
+                Architecture
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="pills-civil-engineering-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-civil-engineering"
+                type="button"
+                role="tab"
+                aria-controls="pills-civil-engineering"
+                aria-selected="false"
+              >
+                Civil Engineering
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="pills-renovation-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-renovation"
+                type="button"
+                role="tab"
+                aria-controls="pills-renovation"
+                aria-selected="false"
+              >
+                Renovation
+              </button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button
+                class="nav-link"
+                id="pills-consulting-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#pills-consulting"
+                type="button"
+                role="tab"
+                aria-controls="pills-consulting"
+                aria-selected="false"
+              >
+                Consulting
+              </button>
+            </li>
+          </ul>
+          <div class="tab-content" id="pills-tabContent">
+            <div
+              class="tab-pane fade show active"
+              id="pills-home"
+              role="tabpanel"
+              aria-labelledby="pills-home-tab"
+              tabindex="0"
+            >
+              <!-- Slider main container -->
+              <div class="swiper" id="offer-slider">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper">
+                  <!-- Slides -->
+                  <div class="swiper-slide">
+                    <div class="offer-card container border">
+                      <div
+                        class="row flex-column-reverse flex-lg-row align-items-center row-gap-5"
+                      >
+                        <div class="col-lg-6">
+                          <div class="offer-card-top px-3 py-2 mb-4">
+                            <p class="mb-0 fw-bold">Construction</p>
+                          </div>
+                          <h1 class="fw-bold mb-3">
+                            Skyline tower: A Modern Commercial High-rise Project
+                          </h1>
+                          <div
+                            class="container px-0 py-5 d-flex flex-wrap justify-content-between gap-4"
+                          >
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Location:</h3>
+                                <p class="mb-0">7525 14th Avenue NY</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-user"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Client:</h3>
+                                <p class="mb-0">Dr. James Carter</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-dollar-sign"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Budget:</h3>
+                                <p class="mb-0">$58,000,00 USD</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-check"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Duration:</h3>
+                                <p class="mb-0">02-03 Years</p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="position-relative d-flex">
+                            <button
+                              type="button"
+                              class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+                            >
+                              <span class="btn-icon">
+                                <i
+                                  class="fa-solid fa-chevron-right text-white"
+                                ></i> </span
+                              >View Project
+                            </button>
+                          </div>
+                        </div>
+                        <div class="col-10 col-sm-8 col-lg-6">
+                          <img
+                            src="Assets/offer1.png"
+                            class="d-block mx-lg-auto img-fluid"
+                            alt="Bootstrap Themes"
+                            width="700"
+                            height="500"
+                            loading="lazy"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="offer-card container border">
+                      <div
+                        class="row flex-column-reverse flex-lg-row align-items-center row-gap-5"
+                      >
+                        <div class="col-lg-6">
+                          <div class="offer-card-top px-3 py-2 mb-4">
+                            <p class="mb-0 fw-bold">Construction</p>
+                          </div>
+                          <h1 class="fw-bold mb-3">
+                            Skyline tower: A Modern Commercial High-rise Project
+                          </h1>
+                          <div
+                            class="container px-0 py-5 d-flex flex-wrap justify-content-between gap-4"
+                          >
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Location:</h3>
+                                <p class="mb-0">7525 14th Avenue NY</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-user"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Client:</h3>
+                                <p class="mb-0">Dr. James Carter</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-dollar-sign"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Budget:</h3>
+                                <p class="mb-0">$58,000,00 USD</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-check"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Duration:</h3>
+                                <p class="mb-0">02-03 Years</p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="position-relative d-flex">
+                            <button
+                              type="button"
+                              class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+                            >
+                              <span class="btn-icon">
+                                <i
+                                  class="fa-solid fa-chevron-right text-white"
+                                ></i> </span
+                              >View Project
+                            </button>
+                          </div>
+                        </div>
+                        <div class="col-10 col-sm-8 col-lg-6">
+                          <img
+                            src="Assets/offer1.png"
+                            class="d-block mx-lg-auto img-fluid"
+                            alt="Bootstrap Themes"
+                            width="700"
+                            height="500"
+                            loading="lazy"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="offer-card container border">
+                      <div
+                        class="row flex-column-reverse flex-lg-row align-items-center row-gap-5"
+                      >
+                        <div class="col-lg-6">
+                          <div class="offer-card-top px-3 py-2 mb-4">
+                            <p class="mb-0 fw-bold">Construction</p>
+                          </div>
+                          <h1 class="fw-bold mb-3">
+                            Skyline tower: A Modern Commercial High-rise Project
+                          </h1>
+                          <div
+                            class="container px-0 py-5 d-flex flex-wrap justify-content-between gap-4"
+                          >
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Location:</h3>
+                                <p class="mb-0">7525 14th Avenue NY</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-user"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Client:</h3>
+                                <p class="mb-0">Dr. James Carter</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-dollar-sign"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Budget:</h3>
+                                <p class="mb-0">$58,000,00 USD</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-check"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Duration:</h3>
+                                <p class="mb-0">02-03 Years</p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="position-relative d-flex">
+                            <button
+                              type="button"
+                              class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+                            >
+                              <span class="btn-icon">
+                                <i
+                                  class="fa-solid fa-chevron-right text-white"
+                                ></i> </span
+                              >View Project
+                            </button>
+                          </div>
+                        </div>
+                        <div class="col-10 col-sm-8 col-lg-6">
+                          <img
+                            src="Assets/offer1.png"
+                            class="d-block mx-lg-auto img-fluid"
+                            alt="Bootstrap Themes"
+                            width="700"
+                            height="500"
+                            loading="lazy"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="offer-card container border">
+                      <div
+                        class="row flex-column-reverse flex-lg-row align-items-center row-gap-5"
+                      >
+                        <div class="col-lg-6">
+                          <div class="offer-card-top px-3 py-2 mb-4">
+                            <p class="mb-0 fw-bold">Construction</p>
+                          </div>
+                          <h1 class="fw-bold mb-3">
+                            Skyline tower: A Modern Commercial High-rise Project
+                          </h1>
+                          <div
+                            class="container px-0 py-5 d-flex flex-wrap justify-content-between gap-4"
+                          >
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Location:</h3>
+                                <p class="mb-0">7525 14th Avenue NY</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-user"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Client:</h3>
+                                <p class="mb-0">Dr. James Carter</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-dollar-sign"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Budget:</h3>
+                                <p class="mb-0">$58,000,00 USD</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-check"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Duration:</h3>
+                                <p class="mb-0">02-03 Years</p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="position-relative d-flex">
+                            <button
+                              type="button"
+                              class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+                            >
+                              <span class="btn-icon">
+                                <i
+                                  class="fa-solid fa-chevron-right text-white"
+                                ></i> </span
+                              >View Project
+                            </button>
+                          </div>
+                        </div>
+                        <div class="col-10 col-sm-8 col-lg-6">
+                          <img
+                            src="Assets/offer1.png"
+                            class="d-block mx-lg-auto img-fluid"
+                            alt="Bootstrap Themes"
+                            width="700"
+                            height="500"
+                            loading="lazy"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="offer-card container border">
+                      <div
+                        class="row flex-column-reverse flex-lg-row align-items-center row-gap-5"
+                      >
+                        <div class="col-lg-6">
+                          <div class="offer-card-top px-3 py-2 mb-4">
+                            <p class="mb-0 fw-bold">Construction</p>
+                          </div>
+                          <h1 class="fw-bold mb-3">
+                            Skyline tower: A Modern Commercial High-rise Project
+                          </h1>
+                          <div
+                            class="container px-0 py-5 d-flex flex-wrap justify-content-between gap-4"
+                          >
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Location:</h3>
+                                <p class="mb-0">7525 14th Avenue NY</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-user"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Client:</h3>
+                                <p class="mb-0">Dr. James Carter</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-dollar-sign"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Budget:</h3>
+                                <p class="mb-0">$58,000,00 USD</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-check"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Duration:</h3>
+                                <p class="mb-0">02-03 Years</p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="position-relative d-flex">
+                            <button
+                              type="button"
+                              class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+                            >
+                              <span class="btn-icon">
+                                <i
+                                  class="fa-solid fa-chevron-right text-white"
+                                ></i> </span
+                              >View Project
+                            </button>
+                          </div>
+                        </div>
+                        <div class="col-10 col-sm-8 col-lg-6">
+                          <img
+                            src="Assets/offer1.png"
+                            class="d-block mx-lg-auto img-fluid"
+                            alt="Bootstrap Themes"
+                            width="700"
+                            height="500"
+                            loading="lazy"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide">
+                    <div class="offer-card container border">
+                      <div
+                        class="row flex-column-reverse flex-lg-row align-items-center row-gap-5"
+                      >
+                        <div class="col-lg-6">
+                          <div class="offer-card-top px-3 py-2 mb-4">
+                            <p class="mb-0 fw-bold">Construction</p>
+                          </div>
+                          <h1 class="fw-bold mb-3">
+                            Skyline tower: A Modern Commercial High-rise Project
+                          </h1>
+                          <div
+                            class="container px-0 py-5 d-flex flex-wrap justify-content-between gap-4"
+                          >
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Location:</h3>
+                                <p class="mb-0">7525 14th Avenue NY</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-user"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Client:</h3>
+                                <p class="mb-0">Dr. James Carter</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-dollar-sign"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Budget:</h3>
+                                <p class="mb-0">$58,000,00 USD</p>
+                              </div>
+                            </div>
+                            <div
+                              class="offer-box d-flex gap-3 align-items-center"
+                            >
+                              <div class="icon">
+                                <i class="fa-solid fa-check"></i>
+                              </div>
+                              <div class="text">
+                                <h3 class="mb-0 fs-5 fw-semibold">Duration:</h3>
+                                <p class="mb-0">02-03 Years</p>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="position-relative d-flex">
+                            <button
+                              type="button"
+                              class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+                            >
+                              <span class="btn-icon">
+                                <i
+                                  class="fa-solid fa-chevron-right text-white"
+                                ></i> </span
+                              >View Project
+                            </button>
+                          </div>
+                        </div>
+                        <div class="col-10 col-sm-8 col-lg-6">
+                          <img
+                            src="Assets/offer1.png"
+                            class="d-block mx-lg-auto img-fluid"
+                            alt="Bootstrap Themes"
+                            width="700"
+                            height="500"
+                            loading="lazy"
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- If we need scrollbar -->
+                <div class="swiper-scrollbar"></div>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="pills-profile"
+              role="tabpanel"
+              aria-labelledby="pills-profile-tab"
+              tabindex="0"
+            >
+              <div class="offer-card container border">
+                <div
+                  class="row flex-column-reverse flex-lg-row align-items-center row-gap-5"
+                >
+                  <div class="col-lg-6">
+                    <div class="offer-card-top px-3 py-2 mb-4">
+                      <p class="mb-0 fw-bold">Construction</p>
+                    </div>
+                    <h1 class="fw-bold mb-3">
+                      Skyline tower: A Modern Commercial High-rise Project
+                    </h1>
+                    <div
+                      class="container px-0 py-5 d-flex flex-wrap justify-content-between gap-4"
+                    >
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Location:</h3>
+                          <p class="mb-0">7525 14th Avenue NY</p>
+                        </div>
+                      </div>
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Client:</h3>
+                          <p class="mb-0">Dr. James Carter</p>
+                        </div>
+                      </div>
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-dollar-sign"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Budget:</h3>
+                          <p class="mb-0">$58,000,00 USD</p>
+                        </div>
+                      </div>
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-check"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Duration:</h3>
+                          <p class="mb-0">02-03 Years</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="position-relative d-flex">
+                      <button
+                        type="button"
+                        class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+                      >
+                        <span class="btn-icon">
+                          <i
+                            class="fa-solid fa-chevron-right text-white"
+                          ></i> </span
+                        >View Project
+                      </button>
+                    </div>
+                  </div>
+                  <div class="col-10 col-sm-8 col-lg-6">
+                    <img
+                      src="Assets/offer1.png"
+                      class="d-block mx-lg-auto img-fluid"
+                      alt="Bootstrap Themes"
+                      width="700"
+                      height="500"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="pills-civil-engineering"
+              role="tabpanel"
+              aria-labelledby="pills-civil-engineering-tab"
+              tabindex="0"
+            >
+              <div class="offer-card container border">
+                <div
+                  class="row flex-column-reverse flex-lg-row align-items-center row-gap-5"
+                >
+                  <div class="col-lg-6">
+                    <div class="offer-card-top px-3 py-2 mb-4">
+                      <p class="mb-0 fw-bold">Construction</p>
+                    </div>
+                    <h1 class="fw-bold mb-3">
+                      Skyline tower: A Modern Commercial High-rise Project
+                    </h1>
+                    <div
+                      class="container px-0 py-5 d-flex flex-wrap justify-content-between gap-4"
+                    >
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Location:</h3>
+                          <p class="mb-0">7525 14th Avenue NY</p>
+                        </div>
+                      </div>
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Client:</h3>
+                          <p class="mb-0">Dr. James Carter</p>
+                        </div>
+                      </div>
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-dollar-sign"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Budget:</h3>
+                          <p class="mb-0">$58,000,00 USD</p>
+                        </div>
+                      </div>
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-check"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Duration:</h3>
+                          <p class="mb-0">02-03 Years</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="position-relative d-flex">
+                      <button
+                        type="button"
+                        class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+                      >
+                        <span class="btn-icon">
+                          <i
+                            class="fa-solid fa-chevron-right text-white"
+                          ></i> </span
+                        >View Project
+                      </button>
+                    </div>
+                  </div>
+                  <div class="col-10 col-sm-8 col-lg-6">
+                    <img
+                      src="Assets/offer1.png"
+                      class="d-block mx-lg-auto img-fluid"
+                      alt="Bootstrap Themes"
+                      width="700"
+                      height="500"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="pills-renovation"
+              role="tabpanel"
+              aria-labelledby="pills-renovation-tab"
+              tabindex="0"
+            >
+              <div class="offer-card container border">
+                <div
+                  class="row flex-column-reverse flex-lg-row align-items-center row-gap-5"
+                >
+                  <div class="col-lg-6">
+                    <div class="offer-card-top px-3 py-2 mb-4">
+                      <p class="mb-0 fw-bold">Construction</p>
+                    </div>
+                    <h1 class="fw-bold mb-3">
+                      Skyline tower: A Modern Commercial High-rise Project
+                    </h1>
+                    <div
+                      class="container px-0 py-5 d-flex flex-wrap justify-content-between gap-4"
+                    >
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Location:</h3>
+                          <p class="mb-0">7525 14th Avenue NY</p>
+                        </div>
+                      </div>
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Client:</h3>
+                          <p class="mb-0">Dr. James Carter</p>
+                        </div>
+                      </div>
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-dollar-sign"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Budget:</h3>
+                          <p class="mb-0">$58,000,00 USD</p>
+                        </div>
+                      </div>
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-check"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Duration:</h3>
+                          <p class="mb-0">02-03 Years</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="position-relative d-flex">
+                      <button
+                        type="button"
+                        class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+                      >
+                        <span class="btn-icon">
+                          <i
+                            class="fa-solid fa-chevron-right text-white"
+                          ></i> </span
+                        >View Project
+                      </button>
+                    </div>
+                  </div>
+                  <div class="col-10 col-sm-8 col-lg-6">
+                    <img
+                      src="Assets/offer1.png"
+                      class="d-block mx-lg-auto img-fluid"
+                      alt="Bootstrap Themes"
+                      width="700"
+                      height="500"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tab-pane fade"
+              id="pills-consulting"
+              role="tabpanel"
+              aria-labelledby="pills-consulting-tab"
+              tabindex="0"
+            >
+              <div class="offer-card container border">
+                <div
+                  class="row flex-column-reverse flex-lg-row align-items-center row-gap-5"
+                >
+                  <div class="col-lg-6">
+                    <div class="offer-card-top px-3 py-2 mb-4">
+                      <p class="mb-0 fw-bold">Construction</p>
+                    </div>
+                    <h1 class="fw-bold mb-3">
+                      Skyline tower: A Modern Commercial High-rise Project
+                    </h1>
+                    <div
+                      class="container px-0 py-5 d-flex flex-wrap justify-content-between gap-4"
+                    >
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Location:</h3>
+                          <p class="mb-0">7525 14th Avenue NY</p>
+                        </div>
+                      </div>
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Client:</h3>
+                          <p class="mb-0">Dr. James Carter</p>
+                        </div>
+                      </div>
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-dollar-sign"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Budget:</h3>
+                          <p class="mb-0">$58,000,00 USD</p>
+                        </div>
+                      </div>
+                      <div class="offer-box d-flex gap-3 align-items-center">
+                        <div class="icon">
+                          <i class="fa-solid fa-check"></i>
+                        </div>
+                        <div class="text">
+                          <h3 class="mb-0 fs-5 fw-semibold">Duration:</h3>
+                          <p class="mb-0">02-03 Years</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="position-relative d-flex">
+                      <button
+                        type="button"
+                        class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+                      >
+                        <span class="btn-icon">
+                          <i
+                            class="fa-solid fa-chevron-right text-white"
+                          ></i> </span
+                        >View Project
+                      </button>
+                    </div>
+                  </div>
+                  <div class="col-10 col-sm-8 col-lg-6">
+                    <img
+                      src="Assets/offer1.png"
+                      class="d-block mx-lg-auto img-fluid"
+                      alt="Bootstrap Themes"
+                      width="700"
+                      height="500"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="why-choose-us">
+      <div class="container px-4">
+        <div
+          class="row row-gap-5 flex-column-reverse flex-lg-row-reverse align-items-center"
+        >
+          <div class="col-lg-6">
+            <div class="highlight d-flex align-items-center gap-2 px-2">
+              <i
+                class="fa-solid fa-circle"
+                style="font-size: 5px; color: #131313"
+              ></i>
+              <p class="mb-0 fw-semibold">Why Choose Us</p>
+            </div>
+            <h1 class="fw-bold mb-0">
+              We are Achieving Success by Competing Effectively with large
+              Worldwide.
+            </h1>
+            <p class="why-choose-text mb-0">
+              Quickly design and customize responsive mobile-first sites with
+              Bootstrap, the world’s most popular front-end open source toolkit,
+              Bootstrap, the world’s most popular front-end open source toolkit,
+              open source toolkit,
+            </p>
+            <div
+              class="bottom d-flex flex-column-reverse flex-sm-row align-items-sm-center justify-content-between justify-content-lg-start"
+            >
+              <div class="b-left pe-3">
+                <div class="feature">
+                  <div class="text-black pb-3 d-flex align-items-center gap-2">
+                    <span
+                      class="rounded-circle d-flex align-items-center justify-content-center"
+                      ><i class="fa-solid fa-plus"></i
+                    ></span>
+                    <h3 class="mb-0 fw-semibold">
+                      Customers are served by Interior
+                    </h3>
+                  </div>
+                  <div class="text-black pb-3 d-flex align-items-center gap-2">
+                    <span
+                      class="rounded-circle d-flex align-items-center justify-content-center"
+                      ><i class="fa-solid fa-plus"></i
+                    ></span>
+                    <h3 class="mb-0 fw-semibold">
+                      Start the in-depth Design process
+                    </h3>
+                  </div>
+                  <div class="text-black pb-3 d-flex align-items-center gap-2">
+                    <span
+                      class="rounded-circle d-flex align-items-center justify-content-center"
+                      ><i class="fa-solid fa-plus"></i
+                    ></span>
+                    <h3 class="mb-0 fw-semibold">
+                      Creating sustainable structures.
+                    </h3>
+                  </div>
+                </div>
+                <div class="position-relative d-flex">
+                  <button
+                    type="button"
+                    class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+                  >
+                    <span class="btn-icon">
+                      <i
+                        class="fa-solid fa-chevron-right text-white"
+                      ></i> </span
+                    >Read More
+                  </button>
+                </div>
+              </div>
+              <div class="b-right ps-3">
+                <span>40+</span>
+                <p>
+                  We have been successfully <br />
+                  <strong class="text-decoration-underline">delivering</strong>
+                  buildings for years.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-8 col-lg-6">
+            <img
+              src="Assets/choose-us.png"
+              class="d-block mx-lg-auto img-fluid"
+              alt="Bootstrap Themes"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pricing-wrapper">
+      <div class="container">
+        <div
+          class="pricing-header pb-5 text-center d-flex flex-column align-items-center"
+        >
+          <div class="highlight d-flex align-items-center gap-2 px-2">
+            <i
+              class="fa-solid fa-circle"
+              style="font-size: 5px; color: #131313"
+            ></i>
+            <p class="mb-0 fw-semibold">Company Price</p>
+          </div>
+          <h1 class="fw-bold lh-base text-body-emphasis">
+            Cost-Effective Way <br />
+            Contractor Memberships
+          </h1>
+        </div>
+        <div class="row text-lg-start row-gap-5">
+          <div class="col-lg-4 col-md-6">
+            <div class="card rounded-0">
+              <div class="card-header">
+                <h4 class="my-0 pb-1 fw-bold">Starter</h4>
+                <p class="mb-0">
+                  Company categories to make it easier for you.
+                </p>
+              </div>
+              <button
+                type="button"
+                class="w-100 fw-bold rounded-0 btn btn-outline-primary"
+              >
+                Choose Plan
+              </button>
+              <div class="card-body">
+                <h1 class="card-title mb-0 fw-bold pricing-card-title">
+                  $499<small class="text-body-secondary fw-light ps-2"
+                    >/Per month</small
+                  >
+                </h1>
+                <ul class="list-unstyled mb-4">
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Subcontractor
+                    Certificates
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Advanced
+                    Budget Controls
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Estimating &
+                    Tendering
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Suite of Job
+                    Casting Reports
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Subcontractor
+                    Worksheets
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Core feature
+                    access
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="card active rounded-0">
+              <div class="card-header">
+                <h4 class="my-0 pb-1 fw-bold">Starter</h4>
+                <p class="mb-0">
+                  Company categories to make it easier for you.
+                </p>
+              </div>
+              <button
+                type="button"
+                class="w-100 fw-bold rounded-0 btn btn-outline-primary bg-black text-white border-0"
+              >
+                Choose Plan
+              </button>
+              <div class="card-body">
+                <h1 class="card-title mb-0 fw-bold pricing-card-title">
+                  $699<small class="text-body-secondary fw-light ps-2"
+                    >/Per month</small
+                  >
+                </h1>
+                <ul class="list-unstyled mb-4">
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Subcontractor
+                    Certificates
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Advanced
+                    Budget Controls
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Estimating &
+                    Tendering
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Suite of Job
+                    Casting Reports
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Subcontractor
+                    Worksheets
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Core feature
+                    access
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="card rounded-0">
+              <div class="card-header">
+                <h4 class="my-0 pb-1 fw-bold">Starter</h4>
+                <p class="mb-0">
+                  Company categories to make it easier for you.
+                </p>
+              </div>
+              <button
+                type="button"
+                class="w-100 fw-bold rounded-0 btn btn-outline-primary"
+              >
+                Choose Plan
+              </button>
+              <div class="card-body">
+                <h1 class="card-title mb-0 fw-bold pricing-card-title">
+                  $899<small class="text-body-secondary fw-light ps-2"
+                    >/Per month</small
+                  >
+                </h1>
+                <ul class="list-unstyled mb-4">
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Subcontractor
+                    Certificates
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Advanced
+                    Budget Controls
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Estimating &
+                    Tendering
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Suite of Job
+                    Casting Reports
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Subcontractor
+                    Worksheets
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-circle-check pe-1"></i> Core feature
+                    access
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="faq-wrapper">
+      <div class="container px-4">
+        <div class="row flex-column-reverse flex-lg-row row-gap-4">
+          <div class="col-lg-6">
+            <div class="highlight d-flex align-items-center gap-2 px-2">
+              <i
+                class="fa-solid fa-circle"
+                style="font-size: 5px; color: #131313"
+              ></i>
+              <p class="mb-0 fw-semibold text-white">Our FAQ</p>
+            </div>
+            <h1 class="fw-bold mb-0 lh-base">
+              I have put Forward some Common Questions to Ease My mind.
+            </h1>
+            <ul
+              class="nav nav-underline pt-5 pb-3 column-gap-5"
+              id="pills-tab"
+              role="tablist"
+            >
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link active"
+                  id="pills-pre-built-tab"
+                  data-bs-toggle="pill"
+                  data-bs-target="#pills-pre-built"
+                  type="button"
+                  role="tab"
+                  aria-controls="pills-pre-built"
+                  aria-selected="true"
+                >
+                  Pre-Built Phase
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="pills-financial-tab"
+                  data-bs-toggle="pill"
+                  data-bs-target="#pills-financial"
+                  type="button"
+                  role="tab"
+                  aria-controls="pills-financial"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Financial
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="pills-general-tab"
+                  data-bs-toggle="pill"
+                  data-bs-target="#pills-general"
+                  type="button"
+                  role="tab"
+                  aria-controls="pills-general"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  General
+                </button>
+              </li>
+            </ul>
+            <div class="tab-content" id="pills-tabContent">
+              <div
+                class="tab-pane fade show active"
+                id="pills-pre-built"
+                role="tabpanel"
+                aria-labelledby="pills-pre-built-tab"
+                tabindex="0"
+              >
+                <div class="accordion accordion-flush" id="Pre-Built">
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button fw-semibold px-0"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#Pre-Built-collapseOne"
+                        aria-expanded="true"
+                        aria-controls="Pre-Built-collapseOne"
+                      >
+                        What type of construction projects do you specialize in?
+                      </button>
+                    </h2>
+                    <div
+                      id="Pre-Built-collapseOne"
+                      class="accordion-collapse collapse show"
+                      data-bs-parent="#Pre-Built"
+                    >
+                      <div class="accordion-body px-0">
+                        Professionals known as architects are responsible for
+                        creating architectural design construction meet
+                        safety,zoning,and environmental regulations. must be
+                        structurally sound to ensure safety.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed fw-semibold px-0"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#Pre-Built-collapseTwo"
+                        aria-expanded="false"
+                        aria-controls="Pre-Built-collapseTwo"
+                      >
+                        What payment options or plans do you offer?
+                      </button>
+                    </h2>
+                    <div
+                      id="Pre-Built-collapseTwo"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#Pre-Built"
+                    >
+                      <div class="accordion-body px-0">
+                        Professionals known as architects are responsible for
+                        creating architectural design construction meet
+                        safety,zoning,and environmental regulations. must be
+                        structurally sound to ensure safety.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed fw-semibold px-0"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#Pre-Built-collapseThree"
+                        aria-expanded="false"
+                        aria-controls="Pre-Built-collapseThree"
+                      >
+                        Do you offer free estimates or quotes for new projects?
+                      </button>
+                    </h2>
+                    <div
+                      id="Pre-Built-collapseThree"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#Pre-Built"
+                    >
+                      <div class="accordion-body px-0">
+                        Professionals known as architects are responsible for
+                        creating architectural design construction meet
+                        safety,zoning,and environmental regulations. must be
+                        structurally sound to ensure safety.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="tab-pane fade"
+                id="pills-financial"
+                role="tabpanel"
+                aria-labelledby="pills-financial-tab"
+                tabindex="0"
+              >
+                <div class="accordion accordion-flush" id="Financial">
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button fw-semibold px-0"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#Financial-collapseOne"
+                        aria-expanded="false"
+                        aria-controls="Financial-collapseOne"
+                      >
+                        What type of construction projects do you specialize in?
+                      </button>
+                    </h2>
+                    <div
+                      id="Financial-collapseOne"
+                      class="accordion-collapse collapse show"
+                      data-bs-parent="#Financial"
+                    >
+                      <div class="accordion-body">
+                        Professionals known as architects are responsible for
+                        creating architectural design construction meet
+                        safety,zoning,and environmental regulations. must be
+                        structurally sound to ensure safety.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed fw-semibold px-0"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#Financial-collapseTwo"
+                        aria-expanded="false"
+                        aria-controls="Financial-collapseTwo"
+                      >
+                        What payment options or plans do you offer?
+                      </button>
+                    </h2>
+                    <div
+                      id="Financial-collapseTwo"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#Financial"
+                    >
+                      <div class="accordion-body">
+                        Professionals known as architects are responsible for
+                        creating architectural design construction meet
+                        safety,zoning,and environmental regulations. must be
+                        structurally sound to ensure safety.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed fw-semibold px-0"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#Financial-collapseThree"
+                        aria-expanded="false"
+                        aria-controls="Financial-collapseThree"
+                      >
+                        Do you offer free estimates or quotes for new projects?
+                      </button>
+                    </h2>
+                    <div
+                      id="Financial-collapseThree"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#Financial"
+                    >
+                      <div class="accordion-body">
+                        Professionals known as architects are responsible for
+                        creating architectural design construction meet
+                        safety,zoning,and environmental regulations. must be
+                        structurally sound to ensure safety.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="tab-pane fade"
+                id="pills-general"
+                role="tabpanel"
+                aria-labelledby="pills-general-tab"
+                tabindex="0"
+              >
+                <div class="accordion accordion-flush" id="General">
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button fw-semibold px-0"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#General-collapseOne"
+                        aria-expanded="false"
+                        aria-controls="General-collapseOne"
+                      >
+                        What type of construction projects do you specialize in?
+                      </button>
+                    </h2>
+                    <div
+                      id="General-collapseOne"
+                      class="accordion-collapse collapse show"
+                      data-bs-parent="#General"
+                    >
+                      <div class="accordion-body">
+                        Professionals known as architects are responsible for
+                        creating architectural design construction meet
+                        safety,zoning,and environmental regulations. must be
+                        structurally sound to ensure safety.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed fw-semibold px-0"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#General-collapseTwo"
+                        aria-expanded="false"
+                        aria-controls="General-collapseTwo"
+                      >
+                        What payment options or plans do you offer?
+                      </button>
+                    </h2>
+                    <div
+                      id="General-collapseTwo"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#General"
+                    >
+                      <div class="accordion-body">
+                        Professionals known as architects are responsible for
+                        creating architectural design construction meet
+                        safety,zoning,and environmental regulations. must be
+                        structurally sound to ensure safety.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed fw-semibold px-0"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#General-collapseThree"
+                        aria-expanded="false"
+                        aria-controls="General-collapseThree"
+                      >
+                        Do you offer free estimates or quotes for new projects?
+                      </button>
+                    </h2>
+                    <div
+                      id="General-collapseThree"
+                      class="accordion-collapse collapse"
+                      data-bs-parent="#General"
+                    >
+                      <div class="accordion-body">
+                        Professionals known as architects are responsible for
+                        creating architectural design construction meet
+                        safety,zoning,and environmental regulations. must be
+                        structurally sound to ensure safety.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-8 col-lg-6">
+            <img
+              src="Assets/faq.png"
+              class="d-block mx-lg-auto img-fluid"
+              alt="Bootstrap Themes"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-wrapper">
+      <div class="container position-relative pb-5">
+        <div
+          class="testimonial-header pb-5 text-center d-flex flex-column align-items-center"
+        >
+          <div class="highlight d-flex align-items-center gap-2 px-2">
+            <i
+              class="fa-solid fa-circle"
+              style="font-size: 5px; color: #131313"
+            ></i>
+            <p class="mb-0 fw-semibold">Testimonial</p>
+          </div>
+          <h1 class="fw-bold lh-base text-body-emphasis">
+            Endorsed by Industry Leaders <br class="d-none d-md-block" />
+            What Our Clients Say
+          </h1>
+        </div>
+        <!-- Slider main container -->
+        <div class="swiper" id="testimonial-slider">
+          <!-- Additional required wrapper -->
+          <div class="swiper-wrapper">
+            <!-- Slides -->
+            <div class="swiper-slide">
+              <div class="row row-gap-5">
+                <div class="col-lg-4 col-md-6">
+                  <div
+                    class="card rounded-0 border-bottom-0 border-end-0 border-start-0"
+                  >
+                    <div
+                      class="card-header bg-transparent px-3 px-lg-0 py-0 pb-3"
+                    >
+                      <div
+                        class="header-top d-flex justify-content-center align-items-center gap-3"
+                      >
+                        <img
+                          src="Assets/testimonial-img1.png"
+                          class="img-fluid"
+                          alt="..."
+                        />
+                        <div class="header-text">
+                          <h3 class="mb-0 fw-semibold">Langua M. Tim</h3>
+                          <p class="mb-0 text-body-secondary">CEO & Founder</p>
+                        </div>
+                      </div>
+                      <div
+                        class="customer-rating pt-4 text-center text-md-start"
+                      >
+                        <span class="fw-bold">Very good customer support</span>
+                        <div
+                          class="rating-icon pt-1 d-flex justify-content-center justify-content-md-start align-items-center juc gap-2"
+                        >
+                          <i
+                            class="fa-solid fa-star"
+                            style="color: #ffe375; font-size: 22px"
+                          ></i>
+                          <small class="text-body-secondary"
+                            >4/5 Avares Rating</small
+                          >
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-body px-0">
+                      <p class="card-text text-body-secondary">
+                        Some quick example text to build on the card title and
+                        make up the bulk of the card’s content.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                  <div
+                    class="card rounded-0 border-bottom-0 border-end-0 border-start-0 bg-black text-white"
+                  >
+                    <div
+                      class="card-header bg-transparent px-3 px-lg-0 py-0 pb-3"
+                    >
+                      <div
+                        class="header-top d-flex justify-content-center align-items-center gap-3"
+                      >
+                        <img
+                          src="Assets/testimonial-img2.png"
+                          class="img-fluid"
+                          alt="..."
+                        />
+                        <div class="header-text">
+                          <h3 class="mb-0 fw-semibold">David Ramson</h3>
+                          <p class="mb-0 text-white-50">Site Supervisor</p>
+                        </div>
+                      </div>
+                      <div
+                        class="customer-rating pt-4 text-center text-md-start"
+                      >
+                        <span class="fw-bold">Very good customer support</span>
+                        <div
+                          class="rating-icon pt-1 d-flex justify-content-center justify-content-md-start align-items-center juc gap-2"
+                        >
+                          <i
+                            class="fa-solid fa-star"
+                            style="color: #ffe375; font-size: 22px"
+                          ></i>
+                          <small class="text-white-50">4/5 Avares Rating</small>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-body px-0">
+                      <p class="card-text text-white-50">
+                        Some quick example text to build on the card title and
+                        make up the bulk of the card’s content.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                  <div
+                    class="card rounded-0 border-bottom-0 border-end-0 border-start-0"
+                  >
+                    <div
+                      class="card-header bg-transparent px-3 px-lg-0 py-0 pb-3"
+                    >
+                      <div
+                        class="header-top d-flex justify-content-center align-items-center gap-3"
+                      >
+                        <img
+                          src="Assets/testimonial-img3.png"
+                          class="img-fluid"
+                          alt="..."
+                        />
+                        <div class="header-text">
+                          <h3 class="mb-0 fw-semibold">Ramson Singhia</h3>
+                          <p class="mb-0 text-body-secondary">Site Manager</p>
+                        </div>
+                      </div>
+                      <div
+                        class="customer-rating pt-4 text-center text-md-start"
+                      >
+                        <span class="fw-bold">Very good customer support</span>
+                        <div
+                          class="rating-icon pt-1 d-flex justify-content-center justify-content-md-start align-items-center gap-2"
+                        >
+                          <i
+                            class="fa-solid fa-star"
+                            style="color: #ffe375; font-size: 22px"
+                          ></i>
+                          <small class="text-body-secondary"
+                            >4/5 Avares Rating</small
+                          >
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-body px-0">
+                      <p class="card-text text-body-secondary">
+                        Some quick example text to build on the card title and
+                        make up the bulk of the card’s content.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="row row-gap-5">
+                <div class="col-lg-4 col-md-6">
+                  <div
+                    class="card rounded-0 border-bottom-0 border-end-0 border-start-0"
+                  >
+                    <div
+                      class="card-header bg-transparent px-3 px-lg-0 py-0 pb-3"
+                    >
+                      <div
+                        class="header-top d-flex justify-content-center align-items-center gap-3"
+                      >
+                        <img
+                          src="Assets/testimonial-img1.png"
+                          class="img-fluid"
+                          alt="..."
+                        />
+                        <div class="header-text">
+                          <h3 class="mb-0 fw-semibold">Langua M. Tim</h3>
+                          <p class="mb-0 text-body-secondary">CEO & Founder</p>
+                        </div>
+                      </div>
+                      <div
+                        class="customer-rating pt-4 text-center text-md-start"
+                      >
+                        <span class="fw-bold">Very good customer support</span>
+                        <div
+                          class="rating-icon pt-1 d-flex justify-content-center justify-content-md-start align-items-center juc gap-2"
+                        >
+                          <i
+                            class="fa-solid fa-star"
+                            style="color: #ffe375; font-size: 22px"
+                          ></i>
+                          <small class="text-body-secondary"
+                            >4/5 Avares Rating</small
+                          >
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-body px-0">
+                      <p class="card-text text-body-secondary">
+                        Some quick example text to build on the card title and
+                        make up the bulk of the card’s content.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                  <div
+                    class="card rounded-0 border-bottom-0 border-end-0 border-start-0 bg-black text-white"
+                  >
+                    <div
+                      class="card-header bg-transparent px-3 px-lg-0 py-0 pb-3"
+                    >
+                      <div
+                        class="header-top d-flex justify-content-center align-items-center gap-3"
+                      >
+                        <img
+                          src="Assets/testimonial-img2.png"
+                          class="img-fluid"
+                          alt="..."
+                        />
+                        <div class="header-text">
+                          <h3 class="mb-0 fw-semibold">David Ramson</h3>
+                          <p class="mb-0 text-white-50">Site Supervisor</p>
+                        </div>
+                      </div>
+                      <div
+                        class="customer-rating pt-4 text-center text-md-start"
+                      >
+                        <span class="fw-bold">Very good customer support</span>
+                        <div
+                          class="rating-icon pt-1 d-flex justify-content-center justify-content-md-start align-items-center juc gap-2"
+                        >
+                          <i
+                            class="fa-solid fa-star"
+                            style="color: #ffe375; font-size: 22px"
+                          ></i>
+                          <small class="text-white-50">4/5 Avares Rating</small>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-body px-0">
+                      <p class="card-text text-white-50">
+                        Some quick example text to build on the card title and
+                        make up the bulk of the card’s content.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                  <div
+                    class="card rounded-0 border-bottom-0 border-end-0 border-start-0"
+                  >
+                    <div
+                      class="card-header bg-transparent px-3 px-lg-0 py-0 pb-3"
+                    >
+                      <div
+                        class="header-top d-flex justify-content-center align-items-center gap-3"
+                      >
+                        <img
+                          src="Assets/testimonial-img3.png"
+                          class="img-fluid"
+                          alt="..."
+                        />
+                        <div class="header-text">
+                          <h3 class="mb-0 fw-semibold">Ramson Singhia</h3>
+                          <p class="mb-0 text-body-secondary">Site Manager</p>
+                        </div>
+                      </div>
+                      <div
+                        class="customer-rating pt-4 text-center text-md-start"
+                      >
+                        <span class="fw-bold">Very good customer support</span>
+                        <div
+                          class="rating-icon pt-1 d-flex justify-content-center justify-content-md-start align-items-center gap-2"
+                        >
+                          <i
+                            class="fa-solid fa-star"
+                            style="color: #ffe375; font-size: 22px"
+                          ></i>
+                          <small class="text-body-secondary"
+                            >4/5 Avares Rating</small
+                          >
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-body px-0">
+                      <p class="card-text text-body-secondary">
+                        Some quick example text to build on the card title and
+                        make up the bulk of the card’s content.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="row row-gap-5">
+                <div class="col-lg-4 col-md-6">
+                  <div
+                    class="card rounded-0 border-bottom-0 border-end-0 border-start-0"
+                  >
+                    <div
+                      class="card-header bg-transparent px-3 px-lg-0 py-0 pb-3"
+                    >
+                      <div
+                        class="header-top d-flex justify-content-center align-items-center gap-3"
+                      >
+                        <img
+                          src="Assets/testimonial-img1.png"
+                          class="img-fluid"
+                          alt="..."
+                        />
+                        <div class="header-text">
+                          <h3 class="mb-0 fw-semibold">Langua M. Tim</h3>
+                          <p class="mb-0 text-body-secondary">CEO & Founder</p>
+                        </div>
+                      </div>
+                      <div
+                        class="customer-rating pt-4 text-center text-md-start"
+                      >
+                        <span class="fw-bold">Very good customer support</span>
+                        <div
+                          class="rating-icon pt-1 d-flex justify-content-center justify-content-md-start align-items-center juc gap-2"
+                        >
+                          <i
+                            class="fa-solid fa-star"
+                            style="color: #ffe375; font-size: 22px"
+                          ></i>
+                          <small class="text-body-secondary"
+                            >4/5 Avares Rating</small
+                          >
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-body px-0">
+                      <p class="card-text text-body-secondary">
+                        Some quick example text to build on the card title and
+                        make up the bulk of the card’s content.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                  <div
+                    class="card rounded-0 border-bottom-0 border-end-0 border-start-0 bg-black text-white"
+                  >
+                    <div
+                      class="card-header bg-transparent px-3 px-lg-0 py-0 pb-3"
+                    >
+                      <div
+                        class="header-top d-flex justify-content-center align-items-center gap-3"
+                      >
+                        <img
+                          src="Assets/testimonial-img2.png"
+                          class="img-fluid"
+                          alt="..."
+                        />
+                        <div class="header-text">
+                          <h3 class="mb-0 fw-semibold">David Ramson</h3>
+                          <p class="mb-0 text-white-50">Site Supervisor</p>
+                        </div>
+                      </div>
+                      <div
+                        class="customer-rating pt-4 text-center text-md-start"
+                      >
+                        <span class="fw-bold">Very good customer support</span>
+                        <div
+                          class="rating-icon pt-1 d-flex justify-content-center justify-content-md-start align-items-center juc gap-2"
+                        >
+                          <i
+                            class="fa-solid fa-star"
+                            style="color: #ffe375; font-size: 22px"
+                          ></i>
+                          <small class="text-white-50">4/5 Avares Rating</small>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-body px-0">
+                      <p class="card-text text-white-50">
+                        Some quick example text to build on the card title and
+                        make up the bulk of the card’s content.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                  <div
+                    class="card rounded-0 border-bottom-0 border-end-0 border-start-0"
+                  >
+                    <div
+                      class="card-header bg-transparent px-3 px-lg-0 py-0 pb-3"
+                    >
+                      <div
+                        class="header-top d-flex justify-content-center align-items-center gap-3"
+                      >
+                        <img
+                          src="Assets/testimonial-img3.png"
+                          class="img-fluid"
+                          alt="..."
+                        />
+                        <div class="header-text">
+                          <h3 class="mb-0 fw-semibold">Ramson Singhia</h3>
+                          <p class="mb-0 text-body-secondary">Site Manager</p>
+                        </div>
+                      </div>
+                      <div
+                        class="customer-rating pt-4 text-center text-md-start"
+                      >
+                        <span class="fw-bold">Very good customer support</span>
+                        <div
+                          class="rating-icon pt-1 d-flex justify-content-center justify-content-md-start align-items-center gap-2"
+                        >
+                          <i
+                            class="fa-solid fa-star"
+                            style="color: #ffe375; font-size: 22px"
+                          ></i>
+                          <small class="text-body-secondary"
+                            >4/5 Avares Rating</small
+                          >
+                        </div>
+                      </div>
+                    </div>
+                    <div class="card-body px-0">
+                      <p class="card-text text-body-secondary">
+                        Some quick example text to build on the card title and
+                        make up the bulk of the card’s content.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- If we need pagination -->
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </div>
+    <div class="team-wrapper">
+      <div class="container position-relative pb-5">
+        <div class="highlight d-flex align-items-center gap-2 px-2">
+          <i
+            class="fa-solid fa-circle"
+            style="font-size: 5px; color: #131313"
+          ></i>
+          <p class="mb-0 fw-semibold">Team Member</p>
+        </div>
+        <div class="team-top d-flex justify-content-between align-items-center">
+          <h1 class="mb-0 fw-bold lh-base text-body-emphasis">
+            Our Team member Meet <br />
+            Best engineers!
+          </h1>
+          <div class="rating-box d-flex align-items-center gap-2">
+            <div class="rating-icon">
+              <i
+                class="fa-solid fa-star"
+                style="color: #000000; font-size: 34px"
+              ></i>
+            </div>
+            <div class="rating-text d-flex flex-column">
+              <span class="fw-bold">4.8/5</span>
+              <small class="text-black">Average Rating</small>
+            </div>
+          </div>
+        </div>
+        <!-- Slider main container -->
+        <div class="swiper" id="team-slider">
+          <!-- Additional required wrapper -->
+          <div class="swiper-wrapper">
+            <!-- Slides -->
+            <div class="swiper-slide">
+              <div class="row row-gap-5">
+                <div class="col-lg-6">
+                  <div class="card rounded-0">
+                    <img
+                      src="Assets/team1.jpg"
+                      class="object-fit-cover mw-100"
+                      height="420"
+                      alt="..."
+                    />
+                    <div class="card-img-overlay rounded-0 bg-white">
+                      <div class="box-header">
+                        <h3 class="mb-1 fw-semibold">Mames Wilcoxen</h3>
+                        <p class="mb-0">Site Engineer</p>
+                        <div class="b-social d-flex gap-2">
+                          <div class="b-social-link">
+                            <a href="#" class="text-black"
+                              ><i class="fa-brands fa-facebook-f"></i
+                            ></a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-brands fa-instagram"></i>
+                            </a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-solid fa-link"></i>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="box-bottom">
+                        <h4 class="mb-0 fw-bold">Office Address:</h4>
+                        <p class="mb-1">
+                          <span class="fw-bold">Gmail:</span> Solution@gmail.com
+                        </p>
+                        <p class="mb-1">
+                          <span class="fw-bold">Map:</span> 7525 14th Avenue NY
+                        </p>
+                        <p class="mb-1">
+                          <span class="fw-bold">Phone:</span> +123-456-7890
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-6">
+                  <div class="card rounded-0">
+                    <img
+                      src="Assets/team2.jpg"
+                      class="object-fit-cover mw-100"
+                      height="420"
+                      alt="..."
+                    />
+                    <div class="card-img-overlay rounded-0 bg-white">
+                      <div class="box-header">
+                        <h3 class="mb-1 fw-semibold">Wilcoxen Wames</h3>
+                        <p class="mb-0">Site Engineer</p>
+                        <div class="b-social d-flex gap-2">
+                          <div class="b-social-link">
+                            <a href="#" class="text-black"
+                              ><i class="fa-brands fa-facebook-f"></i
+                            ></a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-brands fa-instagram"></i>
+                            </a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-solid fa-link"></i>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="box-bottom">
+                        <h4 class="mb-0 fw-bold">Office Address:</h4>
+                        <p class="mb-1">
+                          <span class="fw-bold">Gmail:</span> Solution@gmail.com
+                        </p>
+                        <p class="mb-1">
+                          <span class="fw-bold">Map:</span> 7525 14th Avenue NY
+                        </p>
+                        <p class="mb-1">
+                          <span class="fw-bold">Phone:</span> +123-456-7890
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="row row-gap-5">
+                <div class="col-lg-6">
+                  <div class="card rounded-0">
+                    <img
+                      src="Assets/team1.jpg"
+                      class="object-fit-cover mw-100"
+                      height="420"
+                      alt="..."
+                    />
+                    <div class="card-img-overlay rounded-0 bg-white">
+                      <div class="box-header">
+                        <h3 class="mb-1 fw-semibold">Mames Wilcoxen</h3>
+                        <p class="mb-0">Site Engineer</p>
+                        <div class="b-social d-flex gap-2">
+                          <div class="b-social-link">
+                            <a href="#" class="text-black"
+                              ><i class="fa-brands fa-facebook-f"></i
+                            ></a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-brands fa-instagram"></i>
+                            </a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-solid fa-link"></i>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="box-bottom">
+                        <h4 class="mb-0 fw-bold">Office Address:</h4>
+                        <p class="mb-1">
+                          <span class="fw-bold">Gmail:</span> Solution@gmail.com
+                        </p>
+                        <p class="mb-1">
+                          <span class="fw-bold">Map:</span> 7525 14th Avenue NY
+                        </p>
+                        <p class="mb-1">
+                          <span class="fw-bold">Phone:</span> +123-456-7890
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-6">
+                  <div class="card rounded-0">
+                    <img
+                      src="Assets/team2.jpg"
+                      class="object-fit-cover mw-100"
+                      height="420"
+                      alt="..."
+                    />
+                    <div class="card-img-overlay rounded-0 bg-white">
+                      <div class="box-header">
+                        <h3 class="mb-1 fw-semibold">Wilcoxen Wames</h3>
+                        <p class="mb-0">Site Engineer</p>
+                        <div class="b-social d-flex gap-2">
+                          <div class="b-social-link">
+                            <a href="#" class="text-black"
+                              ><i class="fa-brands fa-facebook-f"></i
+                            ></a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-brands fa-instagram"></i>
+                            </a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-solid fa-link"></i>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="box-bottom">
+                        <h4 class="mb-0 fw-bold">Office Address:</h4>
+                        <p class="mb-1">
+                          <span class="fw-bold">Gmail:</span> Solution@gmail.com
+                        </p>
+                        <p class="mb-1">
+                          <span class="fw-bold">Map:</span> 7525 14th Avenue NY
+                        </p>
+                        <p class="mb-1">
+                          <span class="fw-bold">Phone:</span> +123-456-7890
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="row row-gap-5">
+                <div class="col-lg-6">
+                  <div class="card rounded-0">
+                    <img
+                      src="Assets/team1.jpg"
+                      class="object-fit-cover mw-100"
+                      height="420"
+                      alt="..."
+                    />
+                    <div class="card-img-overlay rounded-0 bg-white">
+                      <div class="box-header">
+                        <h3 class="mb-1 fw-semibold">Mames Wilcoxen</h3>
+                        <p class="mb-0">Site Engineer</p>
+                        <div class="b-social d-flex gap-2">
+                          <div class="b-social-link">
+                            <a href="#" class="text-black"
+                              ><i class="fa-brands fa-facebook-f"></i
+                            ></a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-brands fa-instagram"></i>
+                            </a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-solid fa-link"></i>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="box-bottom">
+                        <h4 class="mb-0 fw-bold">Office Address:</h4>
+                        <p class="mb-1">
+                          <span class="fw-bold">Gmail:</span> Solution@gmail.com
+                        </p>
+                        <p class="mb-1">
+                          <span class="fw-bold">Map:</span> 7525 14th Avenue NY
+                        </p>
+                        <p class="mb-1">
+                          <span class="fw-bold">Phone:</span> +123-456-7890
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-6">
+                  <div class="card rounded-0">
+                    <img
+                      src="Assets/team2.jpg"
+                      class="object-fit-cover mw-100"
+                      height="420"
+                      alt="..."
+                    />
+                    <div class="card-img-overlay rounded-0 bg-white">
+                      <div class="box-header">
+                        <h3 class="mb-1 fw-semibold">Wilcoxen Wames</h3>
+                        <p class="mb-0">Site Engineer</p>
+                        <div class="b-social d-flex gap-2">
+                          <div class="b-social-link">
+                            <a href="#" class="text-black"
+                              ><i class="fa-brands fa-facebook-f"></i
+                            ></a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-brands fa-instagram"></i>
+                            </a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-brands fa-x-twitter"></i>
+                            </a>
+                          </div>
+                          <div class="b-social-link">
+                            <a href="#" class="text-black">
+                              <i class="fa-solid fa-link"></i>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="box-bottom">
+                        <h4 class="mb-0 fw-bold">Office Address:</h4>
+                        <p class="mb-1">
+                          <span class="fw-bold">Gmail:</span> Solution@gmail.com
+                        </p>
+                        <p class="mb-1">
+                          <span class="fw-bold">Map:</span> 7525 14th Avenue NY
+                        </p>
+                        <p class="mb-1">
+                          <span class="fw-bold">Phone:</span> +123-456-7890
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- If we need pagination -->
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </div>
+    <div class="call-to-action">
+      <div class="container pb-5 pb-lg-0">
+        <div class="row align-items-center row-gap-5">
+          <div class="col-sm-8 col-lg-6">
+            <img
+              src="Assets/call-to-action.png"
+              class="d-block mx-lg-auto img-fluid"
+              alt="Bootstrap Themes"
+              width="700"
+              height="500"
+              loading="lazy"
+            />
+          </div>
+          <div class="col-lg-6 ps-lg-5">
+            <div class="highlight d-flex align-items-center gap-2 px-2">
+              <i
+                class="fa-solid fa-circle"
+                style="font-size: 5px; color: #131313"
+              ></i>
+              <p class="mb-0 fw-semibold">Call to Action</p>
+            </div>
+            <h1 class="mb-0 fw-bold text-body-emphasis lh-base">
+              Let's build something great together.
+            </h1>
+            <p class="text mb-0">
+              <span class="fw-bold text-black">Emergency Calling :</span> +988
+              5698 854 562
+            </p>
+            <div class="position-relative d-flex">
+              <button
+                type="button"
+                class="btn btn-primary d-flex justify-content-end border-0 rounded-0 fw-semibold"
+              >
+                <span class="btn-icon">
+                  <i class="fa-solid fa-chevron-right text-white"></i> </span
+                >GET FREE QUOTE
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-wrapper">
+      <div class="container">
+        <div
+          class="contact-header pb-5 text-center d-flex flex-column align-items-center"
+        >
+          <div class="highlight d-flex align-items-center gap-2 px-2">
+            <i
+              class="fa-solid fa-circle"
+              style="font-size: 5px; color: #131313"
+            ></i>
+            <p class="mb-0 fw-semibold text-white">Our Contact</p>
+          </div>
+          <h1 class="fw-bold lh-base text-white">
+            Discover Our Global Presence <br class="d-none d-md-block" />
+            Contact You.
+          </h1>
+        </div>
+        <div class="floating-contact">
+          <div class="container bg-white shadow">
+            <div class="row row-gap-5">
+              <div class="col-lg-4">
+                <div class="left-contact">
+                  <div class="card rounded-0">
+                    <img
+                      src="Assets/contact.png"
+                      class="card-img rounded-0"
+                      height="522"
+                      alt=""
+                    />
+                    <div class="card-img-overlay px-lg-2 py-lg-3">
+                      <h5 class="card-title mb-0 fw-bold pb-4">
+                        Office Contact:-
+                      </h5>
+                      <p class="card-text fw-semibold">
+                        +088(256)568 58 , +569 584 6852
+                      </p>
+                      <p class="card-text fw-semibold">itsupport@gmail.com</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-8">
+                <div class="right-contact">
+                  <form>
+                    <div class="row pb-4 mb-1">
+                      <div class="col-lg-6">
+                        <label for="firstName" class="form-label"
+                          >First Name*</label
+                        >
+                        <input
+                          type="text"
+                          class="form-control"
+                          placeholder="First name"
+                          id="firstName"
+                        />
+                      </div>
+                      <div class="col-lg-6">
+                        <label for="inputEmail4" class="form-label"
+                          >Email*</label
+                        >
+                        <input
+                          type="email"
+                          class="form-control"
+                          placeholder="Ex: demoinfo@gmail.com"
+                          id="inputEmail4"
+                        />
+                      </div>
+                    </div>
+                    <div class="row pb-4 mb-1">
+                      <div class="col-lg-6">
+                        <label for="phone" class="form-label"
+                          >Fast Phone*</label
+                        >
+                        <input
+                          type="text"
+                          class="form-control"
+                          placeholder="Ex: +8(658) 124 569 785 25"
+                          id="phone"
+                        />
+                      </div>
+                      <div class="col-lg-6">
+                        <label for="subject" class="form-label"
+                          >Fast Subject*</label
+                        >
+                        <input
+                          type="text"
+                          class="form-control"
+                          placeholder="Ex: Building Construction"
+                          id="subject"
+                        />
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="col-lg-12">
+                        <label for="message" class="form-label"
+                          >Type You Message*</label
+                        >
+                        <textarea
+                          class="form-control"
+                          placeholder="Type the text you need ......"
+                          id="message"
+                          style="height: 140px"
+                        ></textarea>
+                      </div>
+                      <div class="col-auto pt-4 mt-1">
+                        <div class="position-relative d-">
+                          <button
+                            type="submit"
+                            class="btn btn-primary ps-3 d-flex justify-content-end border-0 rounded-0 fw-semibold"
+                          >
+                            <span class="btn-icon">
+                              <i
+                                class="fa-solid fa-chevron-right text-white"
+                              ></i>
+                            </span>
+                            SEND MESSAGE
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="news-wrapper">
+      <div class="container">
+        <div
+          class="news-header pb-5 text-center d-flex flex-column align-items-center"
+        >
+          <div class="highlight d-flex align-items-center gap-2 px-2">
+            <i
+              class="fa-solid fa-circle"
+              style="font-size: 5px; color: #131313"
+            ></i>
+            <p class="mb-0 fw-semibold">Latest News</p>
+          </div>
+          <h1 class="fw-bold lh-base">News and Insights!</h1>
+        </div>
+        <div class="row row-gap-5">
+          <div class="col-lg-4 col-md-6">
+            <div class="card rounded-0">
+              <img
+                src="Assets/news1.jpg"
+                class="card-img-top rounded-0"
+                height="274"
+                alt="..."
+              />
+              <div class="metadata d-flex flex-column align-items-center">
+                <span class="fw-bold">14</span>
+                <small class="fs-6 fw-normal">FEB</small>
+              </div>
+              <div class="news-feature bg-black text-white">
+                <p class="mb-0">Protocols</p>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title mb-3 fw-bold">
+                  We integrate innovation every stage of construction
+                </h5>
+                <p class="card-text">
+                  The contruction industry is a dynamic and evolving field that
+                  plays a vital....
+                </p>
+                <a
+                  href="#"
+                  class="card-link text-decoration-none text-black fw-semibold"
+                  >Read more..</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="card rounded-0">
+              <img
+                src="Assets/news2.jpg"
+                class="card-img-top rounded-0"
+                height="274"
+                alt="..."
+              />
+              <div class="metadata d-flex flex-column align-items-center">
+                <span class="fw-bold">14</span>
+                <small class="fs-6 fw-normal">FEB</small>
+              </div>
+              <div class="news-feature">
+                <p class="mb-0">Renovation</p>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title mb-3 fw-bold">
+                  We integrate innovation every stage of construction
+                </h5>
+                <p class="card-text">
+                  The contruction industry is a dynamic and evolving field that
+                  plays a vital....
+                </p>
+                <a
+                  href="#"
+                  class="card-link text-decoration-none text-black fw-semibold"
+                  >Read more..</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="card rounded-0">
+              <img
+                src="Assets/news1.jpg"
+                class="card-img-top rounded-0"
+                height="274"
+                alt="..."
+              />
+              <div class="metadata d-flex flex-column align-items-center">
+                <span class="fw-bold">14</span>
+                <small class="fs-6 fw-normal">FEB</small>
+              </div>
+              <div class="news-feature bg-black text-white">
+                <p class="mb-0">Protocols</p>
+              </div>
+              <div class="card-body">
+                <h5 class="card-title mb-3 fw-bold">
+                  We integrate innovation every stage of construction
+                </h5>
+                <p class="card-text">
+                  The contruction industry is a dynamic and evolving field that
+                  plays a vital....
+                </p>
+                <a
+                  href="#"
+                  class="card-link text-decoration-none text-black fw-semibold"
+                  >Read more..</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-wrapper text-white">
+      <div class="container">
+        <footer class="row row-gap-5 text-center text-sm-start">
+          <div class="col-lg-3 col-md-12">
+            <a href="/" class="">
+              <img src="Assets/logo-white.png" alt="" />
+            </a>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <div class="service-col">
+              <h5 class="fw-bold">Section</h5>
+              <ul class="nav flex-column">
+                <li class="nav-item">
+                  <a href="#" class="nav-link p-0">About Us</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link p-0">Services</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link p-0">Blog</a>
+                </li>
+                <li class="nav-item">
+                  <a href="#" class="nav-link p-0">Contact Us</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <h5 class="fw-bold">Blog Post</h5>
+            <div class="blog text-start">
+              <div
+                class="blog-box d-flex justify-content-center justify-content-sm-start gap-3 pb-3"
+              >
+                <div class="blog-img">
+                  <img src="Assets/blog1.png" alt="" />
+                </div>
+                <div class="blog-text">
+                  <span>25 Jun 2025</span>
+                  <p class="mb-0 fw-semibold">
+                    How Weather Can Impact <br />
+                    action Project
+                  </p>
+                </div>
+              </div>
+              <div
+                class="blog-box d-flex justify-content-center justify-content-sm-start gap-3"
+              >
+                <div class="blog-img">
+                  <img src="Assets/blog2.png" alt="" />
+                </div>
+                <div class="blog-text">
+                  <span>25 Jun 2025</span>
+                  <p class="mb-0 fw-semibold">
+                    The Future Of Sustainable <br />
+                    Building Practices
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h5 class="fw-bold">Address</h5>
+            <ul class="nav flex-column">
+              <li class="nav-item mb-4">
+                3891 Ranch View, Richardson, California 62639
+              </li>
+              <li class="nav-item mb-2">
+                <a
+                  href="#"
+                  class="nav-link p-0 text-decoration-underline fw-semibold"
+                  >+088 (256) 568 58</a
+                >
+              </li>
+              <li class="nav-item mb-2">
+                <a
+                  href="#"
+                  class="nav-link p-0 text-decoration-underline fw-semibold"
+                  >itsupport@gmail.com</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="bottom-footer">
+            <div class="container">
+              <div class="row flex-column flex-lg-row text-center row-gap-4">
+                <div class="col-lg-6">
+                  <p class="mb-0">
+                    Copyright 2025 - All Rights Reserved By
+                    <span>MRK_Tech2</span>
+                  </p>
+                </div>
+                <div class="col-lg-6">
+                  <ul class="nav justify-content-center">
+                    <li class="nav-item">
+                      <a href="#" class="nav-link px-2 py-0"> Privacy Policy</a>
+                    </li>
+                    <li class="nav-item">
+                      <a href="#" class="nav-link px-2 py-0">
+                        Terms & Conditions</a
+                      >
+                    </li>
+                    <li class="nav-item">
+                      <a href="#" class="nav-link px-2 py-0"> Legal Info</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="slider.js"></script>
+  </body>
+</html>
